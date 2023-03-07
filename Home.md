@@ -128,6 +128,8 @@ If we want to stop the simulator we have to write:
 docker-compose down
 ```
 
+<br />  
+
 # Kafka
 
 **Step 1 — Creating a User for Kafka**
