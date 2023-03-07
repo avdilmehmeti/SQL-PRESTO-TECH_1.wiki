@@ -590,7 +590,7 @@ using a file manager ssh(CyberDuck for MacOS)
 
 To run the connector we have to define a configuration as JSON file to submit to the worker connector. Save it as `~/mongodb_connect.json`
 
-```json
+```bash
 {
    "name":"mongodb-sink",
    "config":{
