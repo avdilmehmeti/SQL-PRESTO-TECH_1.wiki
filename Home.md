@@ -345,7 +345,7 @@ sudo su - kafka
 
 # MQTT-Dumper
 
-### ****Requirements****
+****Requirements****
 
 Install also this package (JSON processor):
 
@@ -353,7 +353,7 @@ Install also this package (JSON processor):
 sudo apt-get install jq
 ```
 
-### ****MQTT plugin installation****
+****MQTT plugin installation****
 
 Download source package from [https://www.confluent.io/hub/confluentinc/kafka-connect-mqtt](https://www.confluent.io/hub/confluentinc/kafka-connect-mqtt) and unpack in some folder MQTT_CONNECTOR.
 
@@ -385,7 +385,7 @@ curl localhost:8083/connector-plugins | jq
 
 If you can read `io.confluent.connect.mqtt.MqttSinkConnector` then it is ok.
 
-### ****Start connector****
+****Start connector****
 
 It is assumed that Kafka is already running and listening on port 9092. Set also in console the following variable.
 
@@ -407,7 +407,7 @@ curl localhost:8083/connector-plugins | jq
 curl localhost:8083/connectors
 ```
 
-### ****Run MQTT connector****
+****Run MQTT connector****
 
 To run the connector we have to define a configuration as JOSN file to submit to the worker connector. Save it as `~/mqtt_connect.json`
 
@@ -443,7 +443,7 @@ Verify that it is working:
 curl -s "http://localhost:8083/connectors"
 ```
 
-### ****Dump messages****
+****Dump messages****
 
 From the console if you subscribe with a simple consumer you should see messages sent to the broker
 
