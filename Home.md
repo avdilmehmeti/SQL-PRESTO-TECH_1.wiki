@@ -557,7 +557,7 @@ mongo --eval 'db.runCommand({ connectionStatus: 1 })'
 
 `connectionStatus` will check and return the status of the database connection
 
-```json
+```bash
 
 Output
 MongoDB shell version v4.4.0
