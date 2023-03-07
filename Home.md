@@ -4,7 +4,7 @@
 1. [Docker](#docker)
 1. [IoTSimulator](#iotsimulator)
 1. [Kafka](#kafka)
-1. [MQTT-Dumper](#mqttdumper)
+1. [MQTT-Dumper](#MQTT-Dumper)
 1. [MongoDB](#mongodb)
 1. [Mongo-DB Sink Connector](#MongoDBSinkConnector)
 1. [Presto](#presto)  
