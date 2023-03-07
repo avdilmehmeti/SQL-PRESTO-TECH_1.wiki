@@ -17,6 +17,8 @@ We need to create an Ubuntu virtual machine.
 
 The recommended ubuntu version is 20.04
 
+<br />  
+
 # Java
 
 To install this version, first update the package index:
