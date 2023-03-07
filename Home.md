@@ -453,7 +453,7 @@ $KAFKA_HOME/bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --to
 
 # MongoDB
 
-### **Step 1 — Installing MongoDB**
+**Step 1 — Installing MongoDB**
 
 To start, import the public GPG key for the latest stable version of MongoDB by running the following command.
 
@@ -516,7 +516,7 @@ Following that, you can install MongoDB:
 sudo apt install mongodb-org
 ```
 
-### **Step 2 — Starting the Mongmongodb ioDB Service and Testing the Database**
+**Step 2 — Starting the Mongmongodb ioDB Service and Testing the Database**
 
 Run the following `systemctl` command to start the MongoDB service:
 
