@@ -712,7 +712,7 @@ Catalogs are registered by creating a catalog properties file in the `etc/catal
 
 So **you just need to create the directory to attach later the mongo db connector**
 
-### Installing Python
+**Installing Python**
 
 Before running Presto you need to install python on your machine. This is the command:
 
@@ -726,7 +726,7 @@ Then we create a symlink to it:
 sudo ln -s /usr/bin/python3 /usr/bin/python
 ```
 
-### **Running Presto**
+**Running Presto**
 
 The installation directory contains the launcher script in `bin/launcher`. Presto can be started as a daemon by running the following:
 
@@ -745,8 +745,7 @@ For stopping :
 ```bash
 bin/launcher stop
 ```
-
-### ****MongoDB Connector****
+****MongoDB Connector****
 
 This connector allows the use of MongoDB collections as tables in Presto.
 
@@ -757,7 +756,7 @@ connector.name=mongodb
 mongodb.seeds=127.0.0.1:27017
 ```
 
-### ****Command Line Interface****
+****Command Line Interface****
 
 Download [presto-cli-0.279-executable.jar](https://repo1.maven.org/maven2/com/facebook/presto/presto-cli/0.279/presto-cli-0.279-executable.jar), rename it to `presto`, make it executable with `chmod +x`, then run it:
 
