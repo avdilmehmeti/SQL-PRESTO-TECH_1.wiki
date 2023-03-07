@@ -688,7 +688,7 @@ The JVM config file, `etc/jvm.config`, contains a list of command line options 
 
 The following provides a good starting point for creating `etc/jvm.config`
 
-```json
+```bash
 -server
 -Djdk.attach.allowAttachSelf=true
 -Xmx16G
@@ -704,7 +704,7 @@ The following provides a good starting point for creating `etc/jvm.config`
 
 The config properties file, `etc/config.properties`, contains the configuration for the Presto server. Every Presto server can function as both a coordinator and a worker, but dedicating a single machine to only perform coordination work provides the best performance on larger clusters. Use this configuration:
 
-```json
+```bash
 coordinator=true
 node-scheduler.include-coordinator=true
 http-server.http.port=8090
@@ -718,7 +718,7 @@ discovery.uri=http://127.0.0.1:8090
 
 The optional log levels file, `etc/log.properties`, allows setting the minimum log level for named logger hierarchies. Every logger has a name, which is typically the fully qualified name of the class that uses the logger. Loggers have a hierarchy based on the dots in the name (like Java packages). For example, consider the following log levels file:
 
-```json
+```bash
 com.facebook.presto=INFO
 ```
 **Catalog Properties**
@@ -733,13 +733,13 @@ So **you just need to create the directory to attach later the mongo db connecto
 
 Before running Presto you need to install python on your machine. This is the command:
 
-```python
+```bash
 apt-get install python3
 ```
 
 Then we create a symlink to it:
 
-```python
+```bash
 sudo ln -s /usr/bin/python3 /usr/bin/python
 ```
 
