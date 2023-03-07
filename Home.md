@@ -6,7 +6,7 @@
 1. [Kafka](#kafka)
 1. [MQTT-Dumper](#mqttdumper)
 1. [MongoDB](#mongodb)
-1. [Mongo-DB,SinkConnector](#Mongo-DB,SinkConnector)
+1. [Mongo-DB,SinkConnector](#mongodbsinkconnector)
 1. [Presto](#presto)
 
 
@@ -560,7 +560,7 @@ MongoDB server version: 4.4.0
 }
 ```
 
-# Mongo-DB,SinkConnector
+# mongodbsinkconnector
 
 ### ****Mongo db Sink plugin installation****
 
