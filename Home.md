@@ -9,8 +9,7 @@
 1. [Mongo-DB Sink Connector](#MongoDBSinkConnector)
 1. [Presto](#presto)  
 
-
-
+<br>
 # Ubuntu
 
 We need to create an Ubuntu virtual machine. 
