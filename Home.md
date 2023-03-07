@@ -6,7 +6,7 @@
 1. [Kafka](#kafka)
 1. [MQTT-Dumper](#mqttdumper)
 1. [MongoDB](#mongodb)
-1. [Mongo-DB Sink Connector](#Mongo-DB Sink Connector)
+1. [Mongo-DB Sink Connector](#mongodbsinkconnector)
 1. [Presto](#presto)
 
 
