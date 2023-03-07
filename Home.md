@@ -562,7 +562,7 @@ MongoDB server version: 4.4.0
 
 # MongoDBSinkConnector
 
-### ****Mongo db Sink plugin installation****
+****Mongo db Sink plugin installation****
 
 Download source package from:
 
@@ -612,7 +612,7 @@ curl -X DELETE http://localhost:8083/connectors/<connector-name>
 
 # Presto
 
-### **Installing Presto**
+**Installing Presto**
 
 Download the Presto server tarball
 
@@ -634,7 +634,7 @@ Presto needs a *data* directory for storing logs, etc. We recommend creating a 
 mkdir /home/presto/presto-data
 ```
 
-### **Configuring Presto**
+**Configuring Presto**
 
 Create an `etc` directory inside the installation directory. This will hold the following configuration:
 
@@ -643,7 +643,7 @@ Create an `etc` directory inside the installation directory. This will hold th
 - Config Properties: configuration for the Presto server. See the **[Properties Reference](https://prestodb.io/docs/current/admin/properties.html)** for available configuration properties.
 - Catalog Properties: configuration for **[Connectors](https://prestodb.io/docs/current/connector.html)** (data sources). The available catalog configuration properties for a connector are described in the respective connector documentation.
 
-### **Node Properties**
+**Node Properties**
 
 The node properties file, `etc/node.properties`, contains configuration specific to each node.
 
@@ -665,7 +665,7 @@ You have to change the [node.id](http://node.id) with the uuid taken from MongoD
 mongo --eval 'db.runCommand({ connectionStatus: 1 })'
 ```
 
-### **JVM Config**
+**JVM Config**
 
 The JVM config file, `etc/jvm.config`, contains a list of command line options used for launching the Java Virtual Machine.
 
@@ -683,7 +683,7 @@ The following provides a good starting point for creating `etc/jvm.config`
 -XX:+ExitOnOutOfMemoryError
 ```
 
-### **Config Properties**
+**Config Properties**
 
 The config properties file, `etc/config.properties`, contains the configuration for the Presto server. Every Presto server can function as both a coordinator and a worker, but dedicating a single machine to only perform coordination work provides the best performance on larger clusters. Use this configuration:
 
@@ -697,15 +697,14 @@ discovery-server.enabled=true
 discovery.uri=http://127.0.0.1:8090
 ```
 
-### **Log Levels**
+**Log Levels**
 
 The optional log levels file, `etc/log.properties`, allows setting the minimum log level for named logger hierarchies. Every logger has a name, which is typically the fully qualified name of the class that uses the logger. Loggers have a hierarchy based on the dots in the name (like Java packages). For example, consider the following log levels file:
 
 ```json
 com.facebook.presto=INFO
 ```
-
-### **Catalog Properties**
+**Catalog Properties**
 
 Presto accesses data via *connectors*, which are mounted in catalogs. The connector provides all of the schemas and tables inside of the catalog.
 
