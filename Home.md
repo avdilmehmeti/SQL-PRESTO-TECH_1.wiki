@@ -768,7 +768,7 @@ This connector allows the use of MongoDB collections as tables in Presto.
 
 To configure the MongoDB connector, create a catalog properties file`etc/catalog/mongodb.properties`with the following contents, replacing the properties as appropriate:
 
-```json
+```bash
 connector.name=mongodb
 mongodb.seeds=127.0.0.1:27017
 ```
