@@ -123,7 +123,7 @@ docker-compose down
 
 # Kafka
 
-### **Step 1 — Creating a User for Kafka**
+Step 1 — Creating a User for Kafka
 
 Because Kafka can handle requests over a network, your first step is to create a dedicated user for the service. This minimizes damage to your Ubuntu machine in the event that someone compromises the Kafka server. We will create a dedicated `kafka` user in this step.
 
@@ -149,7 +149,7 @@ su -l kafka
 
 Now that you’ve created a Kafka-specific user, you are ready to download and extract the Kafka binaries.
 
-### **Step 2 — Downloading and Extracting the Kafka Binaries**
+Step 2 — Downloading and Extracting the Kafka Binaries
 
 To start, create a directory in `/home/kafka`called `Downloads`to store your downloads:
 
@@ -176,7 +176,7 @@ Extract the archive you downloaded using the `tar` command:
 tar -xvzf ~/Downloads/kafka.tgz --strip 1
 ```
 
-### **Step 3 — Configuring the Kafka Server**
+Step 3 — Configuring the Kafka Server
 
 Kafka’s configuration options are specified in `server.properties`. Open this file with `nano`
  or your favorite editor:
@@ -200,7 +200,7 @@ log.dirs=/home/kafka/logs
 
 Save and close the file. Now that you’ve configured Kafka, your next step is to create systemd unit files for running and enabling the Kafka server on startup.
 
-### **Step 4 — Creating Systemd Unit Files and Starting the Kafka Server**
+Step 4 — Creating Systemd Unit Files and Starting the Kafka Server
 
 In this section, you will create [systemd unit files](https://www.digitalocean.com/community/tutorials/understanding-systemd-units-and-unit-files) for the Kafka service. This will help you perform common service actions such as starting, stopping, and restarting Kafka.
 
@@ -286,7 +286,7 @@ sudo systemctl enable kafka
 
 In this step, you started and enabled the `kafka` and `zookeeper` services. In the next step, you will check the Kafka installation.
 
-### **Step 5 — Testing the Kafka Installation**
+Step 5 — Testing the Kafka Installation
 
 In this step, you will test your Kafka installation. Specifically, you will publish and consume a **“Hello World”** message to make sure the Kafka server is behaving correctly.
 
@@ -321,7 +321,7 @@ Output
 Hello, World
 ```
 
-### **Step 6 — Hardening the Kafka Server**
+Step 6 — Hardening the Kafka Server
 
 With your installation complete, you can remove the `kafka` user’s admin privileges. Before you do so, log out and log back in as any other non-root sudo user. If you are still running the same shell session that you started this tutorial with, type `exit`
 
