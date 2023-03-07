@@ -90,6 +90,8 @@ echo $JAVA_HOME
 
 You’ll see the path you just set.
 
+<br />  
+
 # Docker
 
 For docker installation we just need the comand:
@@ -97,6 +99,8 @@ For docker installation we just need the comand:
 ```bash
 sudo snap install docker
 ```
+
+<br />  
 
 # IoTSimulator
 
@@ -346,6 +350,8 @@ At this point, only root or a sudo user can log in as `kafka` by typing in the 
 sudo su - kafka
 ```
 
+<br />  
+
 # MQTT-Dumper
 
 ****Requirements****
@@ -453,6 +459,8 @@ From the console if you subscribe with a simple consumer you should see messages
 ```bash
 $KAFKA_HOME/bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic mqtt.echo --from-beginning
 ```
+
+<br />  
 
 # MongoDB
 
@@ -563,6 +571,8 @@ MongoDB server version: 4.4.0
 }
 ```
 
+<br />  
+
 # MongoDBSinkConnector
 
 ****Mongo db Sink plugin installation****
@@ -612,6 +622,8 @@ To delete a connector, you can run:
 ```bash
 curl -X DELETE http://localhost:8083/connectors/<connector-name>
 ```
+
+<br />  
 
 # Presto
 
