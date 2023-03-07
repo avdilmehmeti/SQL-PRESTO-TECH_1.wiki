@@ -1,7 +1,13 @@
 ### Table of Contents:
+1. [Ubuntu](#ubuntu)
 1. [Java](#java)
 
-# JAVA
+
+# Ubuntu
+
+We need to create an Ubuntu virtual machine. 
+
+The recommended ubuntu version is 20.04
 
 # Java
 
